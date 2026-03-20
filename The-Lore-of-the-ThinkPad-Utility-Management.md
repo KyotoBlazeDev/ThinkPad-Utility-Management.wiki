@@ -1,4 +1,4 @@
-<img width="486" height="223" alt="TUM_logo" src="https://github.com/user-attachments/assets/cb8d564d-3745-407e-93fd-119257aca791" />
+<img width="282" height="131" alt="TUM_logo" src="https://github.com/user-attachments/assets/cb8d564d-3745-407e-93fd-119257aca791" />
 
 *How a diagnostic tool was born from frustration, built across conversations, and grew into something bigger than its original purpose.*
 
